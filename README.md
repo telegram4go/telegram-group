@@ -34,3 +34,8 @@
 - 🔨&💡 - [信用卡](https://t.me/cdgroup)
 - 🔨&👥 - [海淘攻略](https://t.me/ihaitao)
 - 🤑&👥 - [投机](https://t.me/go4chance)
+
+## 搜索与新手工具
+
+- 🔍&🤖 - [搜罗中文群频与网盘搜索引擎](https://t.me/souluo1bot)
+- 📱&💡 - [电报官方简体中文包与iOS解除限制指南](https://t.me/tg_newbie_guide)
